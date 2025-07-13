@@ -1,1 +1,26 @@
-Welcome to the esologs-python wiki!
+# ESO Logs Python Wiki
+
+Welcome to the ESO Logs Python wiki! This is a Python client library for accessing the [ESO Logs API v2](https://www.esologs.com/v2-api-docs/eso/).
+
+## Quick Links
+
+- **[Full Documentation](https://esologs-python.readthedocs.io/)** - Comprehensive guides and API reference
+- **[GitHub Repository](https://github.com/knowlen/esologs-python)** - Source code and issue tracking
+- **[Quick Start Guide](Quick-Start)** - Get started in 5 minutes
+
+## Project Status
+
+- **Version**: 0.2.0-alpha
+- **API Coverage**: ~75%
+- **Tests**: 278 tests across 4 suites
+- **Documentation**: Complete with live examples
+
+## Getting Help
+
+- Check our [comprehensive documentation](https://esologs-python.readthedocs.io/)
+- Report issues on [GitHub](https://github.com/knowlen/esologs-python/issues)
+- Review the [API Reference](https://esologs-python.readthedocs.io/en/latest/api-reference/game-data/) for method details
+
+## Contributing
+
+We welcome contributions! See our [Contributing Guide](https://esologs-python.readthedocs.io/en/latest/development/contributing/) for details.
