@@ -16,7 +16,7 @@ pip install esologs-python
 
 ## Project Status
 
-- **Version**: 0.2.0a1
+- **Version**: 0.2.0a2
 - **API Coverage**: ~83%
 - **Tests**: 278 tests across 4 suites
 - **Documentation**: Complete with live examples
