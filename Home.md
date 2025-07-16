@@ -8,9 +8,15 @@ Welcome to the ESO Logs Python wiki! This is a Python client library for accessi
 - **[GitHub Repository](https://github.com/knowlen/esologs-python)** - Source code and issue tracking
 - **[Quickstart Guide](Quickstart)** - Get started in 5 minutes
 
+## Installation
+
+```bash
+pip install esologs-python
+```
+
 ## Project Status
 
-- **Version**: 0.2.0-alpha
+- **Version**: 0.2.0a1
 - **API Coverage**: ~83%
 - **Tests**: 278 tests across 4 suites
 - **Documentation**: Complete with live examples

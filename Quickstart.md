@@ -11,12 +11,11 @@ Get up and running with ESO Logs Python in 5 minutes!
 ## 1. Installation
 
 ```bash
-# Clone the repository
-git clone https://github.com/knowlen/esologs-python.git
-cd esologs-python
+# Install from PyPI
+pip install esologs-python
 
-# Install the package
-pip install -e .
+# Or for latest development version
+pip install git+https://github.com/knowlen/esologs-python.git@main
 ```
 
 ## 2. Get API Credentials
