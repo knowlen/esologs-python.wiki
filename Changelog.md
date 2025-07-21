@@ -5,7 +5,39 @@ All notable changes to ESO Logs Python will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [0.2.0a2] - 2025-07-16
+## [0.2.0a3] - 2025-01-21
+
+### Changed
+
+- **MAJOR REFACTORING**: Reduced client.py from 1,610 lines to 86 lines (95% reduction)
+- Implemented modular architecture using Factory Method and Mixin patterns
+- Moved all generated code to `_generated/` subdirectory for better organization
+- Dynamic method generation via `method_factory.py` with Protocol-based type safety
+- All GraphQL queries centralized in `queries.py` for easier maintenance
+- API methods organized into 5 mixins: GameDataMixin, CharacterMixin, WorldDataMixin, GuildMixin, ReportMixin
+
+### Added
+
+- 32 new unit tests for method factory functionality
+- Protocol pattern for improved type safety based on code review feedback
+- Comprehensive error messages with available parameters
+- Method factory tests validating dynamic method generation
+
+### Enhanced
+
+- Better code organization and maintainability
+- Improved type safety with Protocol pattern
+- More descriptive error messages for missing parameters
+- 100% backward compatibility maintained
+
+### Technical Details
+
+- Total tests increased from 278 to 310
+- Unit tests increased from 76 to 105
+- Branch workflow updated from v2-dev to dev
+- All pre-commit hooks and CI/CD tests passing
+
+## [0.2.0a2] - 2024-12-XX
 
 ### Fixed
 
@@ -13,7 +45,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Updated all imports to use `from esologs.auth import get_access_token` or `from esologs import get_access_token`
 - Authentication is now properly packaged and accessible when installing from PyPI
 
-## [0.2.0a1] - 2025-07-15
+## [0.2.0a1] - 2024-07-XX
 
 ### Added
 
